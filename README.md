@@ -15,3 +15,16 @@ File `database/inventaris_mediacom.sql` adalah snapshot database untuk pemulihan
 Jika belum ada akun Admin, buat dari terminal dengan `flask --app main create-admin`. Pendaftaran publik ditutup. Admin mengelola akun, barang, dan ruangan; Admin serta Pembimbing dapat mencatat peminjaman dan pengembalian.
 
 Untuk mengganti koneksi Laragon, atur `MYSQL_HOST`, `MYSQL_PORT`, `MYSQL_USER`, dan `MYSQL_PASSWORD`. Nama database tetap `inventaris_mediacom` agar aplikasi tidak membuat database kedua.
+
+## Struktur proyek
+
+```text
+main.py                         Alur halaman, login, role, dan fitur aplikasi
+repository.py                   Koneksi MySQL dan struktur tabel
+requirements.txt                Daftar pustaka Python yang diperlukan
+database/inventaris_mediacom.sql Snapshot untuk pemulihan database
+static/css, static/js, images   Tampilan, interaksi, dan gambar
+templates/                     Halaman HTML aplikasi
+```
+
+Folder `venv` hanya lingkungan Python lokal untuk menjalankan aplikasi. Folder ini dibuat di komputer pengembang dan tidak perlu dikirim ke GitHub; dependensi dapat dipasang ulang dari `requirements.txt`.

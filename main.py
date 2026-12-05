@@ -21,7 +21,7 @@ init_db()
 
 
 def is_duplicate_key_error(error):
-    """Kenali error duplikat dari MySQL maupun SQLite lama."""
+    """Kenali error duplikat dari MySQL."""
     error_code = error.args[0] if getattr(error, "args", ()) else None
     return error_code == 1062 or "UNIQUE" in str(error).upper()
 

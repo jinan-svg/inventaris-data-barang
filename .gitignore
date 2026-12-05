@@ -2,11 +2,7 @@
 __pycache__/
 *.py[cod]
 venv/
-vnv/
 .venv/
 
-# Local configuration and SQLite data (may contain user/account records)
+# Local configuration
 .env
-instance/*.db
-instance/*.db-shm
-instance/*.db-wal
